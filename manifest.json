@@ -1,0 +1,17 @@
+{
+  "name": "AI 10X",
+  "short_name": "AI 10X",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090914",
+  "theme_color": "#090914",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
